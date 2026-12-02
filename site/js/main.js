@@ -154,8 +154,9 @@ document.addEventListener('DOMContentLoaded', function () {
     var s = w / geo.vb.width;
     var half = s * geo.archHalf;
     // as far beside the photo as the screen allows; whatever doesn't fit passes behind the photo
-    var center = Math.max(16 + half, photo.left - half - 24);
-    var left = center - s * (geo.archMid - geo.vb.x);
+    var ltr = document.documentElement.dir === 'ltr';   // English: photo on the right, road enters from the right edge (mirrored)
+    var center = ltr ? Math.min(window.innerWidth - 16 - half, photo.right + half + 24) : Math.max(16 + half, photo.left - half - 24);
+    var left = ltr ? center - w + s * (geo.archMid - geo.vb.x) : center - s * (geo.archMid - geo.vb.x);
     var top = photo.top - 48 - s * (geo.archTop - geo.vb.y);       // arc rises a little above the photo
     svg.style.width = w + 'px';
     svg.style.left = (left - wrap.left) + 'px';
@@ -198,5 +199,13 @@ document.addEventListener('DOMContentLoaded', function () {
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
     if (!seen) setTimeout(openPop, 700);
+  }
+
+  // promo film: a big play button over the poster, then the native controls take over
+  var film = document.querySelector('.film-frame');
+  if (film) {
+    var vid = film.querySelector('video'), playBtn = film.querySelector('.film-play');
+    playBtn.addEventListener('click', function () { vid.play(); vid.focus(); });
+    vid.addEventListener('play', function () { film.classList.add('is-playing'); });
   }
 });

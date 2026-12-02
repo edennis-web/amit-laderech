@@ -56,7 +56,7 @@
     bar.querySelector('[data-ck="all"]').addEventListener('click', function () { save({ analytics: true, marketing: true }); });
     bar.querySelector('[data-ck="essential"]').addEventListener('click', function () { save({ analytics: false, marketing: false }); });
     bar.querySelector('[data-ck="prefs"]').addEventListener('click', function () {
-      if (prefs.hidden) { prefs.hidden = false; this.textContent = 'שמירת הבחירה'; return; }
+      if (prefs.hidden) { prefs.hidden = false; this.textContent = document.documentElement.lang === 'en' ? 'Save my choice' : 'שמירת הבחירה'; return; }
       save({ analytics: bar.querySelector('#ck-analytics').checked, marketing: bar.querySelector('#ck-marketing').checked });
     });
     document.querySelectorAll('[data-open-cookies]').forEach(function (el) {

@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
   document.getElementById('total').textContent = cards.length;
   cards.forEach(function () { dots.appendChild(document.createElement('span')); });
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabbar a'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabbar a[href^="#"]'));
   var current = 0;
 
   function setActive(i) {

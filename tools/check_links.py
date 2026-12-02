@@ -34,7 +34,7 @@ def parse(path):
 
 
 def main():
-    pages = sorted(SITE.glob('*.html')) + [SITE / 'young' / 'index.html']
+    pages = sorted(SITE.glob('*.html')) + sorted(SITE.glob('en/*.html')) + [SITE / 'young' / 'index.html']
     parsed = {pg: parse(pg) for pg in pages}
     errors, external = [], set()
     for pg, p in parsed.items():

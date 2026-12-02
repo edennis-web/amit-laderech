@@ -9,15 +9,17 @@
 <meta property="og:title" content="עמית לדרך | מנטורינג משנה חיים">
 <meta property="og:description" content="כמה פעמים יש לנו הזדמנות לשנות מסלול חיים של מישהו?">
 <meta property="og:locale" content="he_IL">
+<link rel="alternate" hreflang="he" href="./">
+<link rel="alternate" hreflang="en" href="en/">
 <link rel="icon" href="assets/brand/symbol/compass-mark.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/Heebo-Variable.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="css/tokens.css?v=f0388932">
-<link rel="stylesheet" href="css/base.css?v=f0388932">
-<link rel="stylesheet" href="css/main.css?v=f0388932">
+<link rel="stylesheet" href="css/tokens.css?v=476d4757">
+<link rel="stylesheet" href="css/base.css?v=476d4757">
+<link rel="stylesheet" href="css/main.css?v=476d4757">
 <script>document.documentElement.classList.add('js');</script>
-<script src="js/cookies.js?v=f0388932" defer></script>
-<script src="js/route-draw.js?v=f0388932" defer></script>
-<script src="js/main.js?v=f0388932" defer></script>
+<script src="js/cookies.js?v=476d4757" defer></script>
+<script src="js/route-draw.js?v=476d4757" defer></script>
+<script src="js/main.js?v=476d4757" defer></script>
 </head>
 <body>
 <!-- @header -->
@@ -27,7 +29,7 @@
 <a class="youth-strip" href="young/" target="_blank" rel="noopener">
   <span>חיילת או חייל משוחרר/ת?</span>
   <b>יש לך אתר משלך</b>
-</a>
+<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
 
 <header class="site-header">
   <div class="wrap">
@@ -57,31 +59,19 @@
             <li><a href="join.html#donate">תרומה</a></li>
             <li><a href="mentors.html">מנטורים ומנטוריות</a></li>
             <li><a href="companies.html">חברות וארגונים</a></li>
-            <li><a href="young/" target="_blank" rel="noopener">חיילות וחיילים משוחררים</a></li>
+            <li><a href="young/" target="_blank" rel="noopener">חיילות וחיילים משוחררים<span class="sr-only"> (נפתח בלשונית חדשה)</span></a></li>
           </ul>
         </li>
         <li data-section="model"><a class="nav-top" href="model.html">המודל שלנו</a></li>
-        <li class="has-sub" data-section="resources">
-          <button class="nav-top" aria-expanded="false" aria-controls="sub-res">מאגר מענים<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
-          <ul class="sub" id="sub-res">
-            <li><a href="resources.html">כל המענים</a></li>
-            <li><a href="employment-education.html">תעסוקה והשכלה</a></li>
-            <li><a href="emotional-support.html">תמיכה רגשית</a></li>
-            <li><a href="scholarships.html">מלגות</a></li>
-            <li><a href="professional-advice.html">ייעוץ מקצועי</a></li>
-            <li><a href="rights.html">מיצוי זכויות</a></li>
-            <li><a href="volunteering.html">התנדבות</a></li>
-          </ul>
-        </li>
         <li class="has-sub" data-section="news">
           <button class="nav-top" aria-expanded="false" aria-controls="sub-news">עדכונים<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
           <ul class="sub" id="sub-news">
-            <li><a href="blog.html">בלוג וניוזלטר</a></li>
+            <li><a href="blog.html">בלוג</a></li>
             <li><a href="press.html">מדברים עלינו</a></li>
           </ul>
         </li>
         <li data-section="contact"><a class="nav-top" href="contact.html">דברו איתנו</a></li>
-        <li class="nav-en"><a class="nav-top" href="https://www.amitladerech.org/english" lang="en" hreflang="en">EN</a></li>
+        <li class="nav-en"><a class="nav-top" href="en/" lang="en" hreflang="en" aria-label="English">EN</a></li>
       </ul>
     </nav>
     <div class="header-cta">
@@ -101,7 +91,7 @@
       <h1 id="hero-title"><span>כמה פעמים</span> <span>יש לנו הזדמנות</span> <span>לשנות <em>מסלול חיים</em></span> <span>של מישהו?</span></h1>
       <p class="lead">עמית לדרך מלווה חיילות וחיילים משוחררים שגדלו בסביבה מוחלשת - עם מנטור אישי לשנה שלמה.</p>
       <div class="hero-ctas">
-        <a class="hero-young" href="young/" target="_blank" rel="noopener"><span>חיילת או חייל משוחרר/ת?</span> <b>יש לך אתר משלך</b></a>
+        <a class="hero-young" href="young/" target="_blank" rel="noopener"><span>חיילת או חייל משוחרר/ת?</span> <b>יש לך אתר משלך</b><span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
         <div class="actions">
           <a class="btn btn-orange" href="https://meshulam.co.il/quick_payment?b=8d4ee407628d09dd5983479d393cd06f">אני רוצה לתרום</a>
           <a class="btn btn-outline-white" href="mentors.html">להיות מנטור/ית</a>
@@ -157,6 +147,24 @@
     </div>
   </section>
 
+  <!-- VIDEO: the promo film, plays only on click (self-hosted, no third-party cookies) -->
+  <section class="section film" aria-labelledby="film-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">הסיפור שלנו בסרטון</p>
+        <h2 id="film-title" class="h1">צומת הדרכים שבה<br>מנטור משנה חיים</h2>
+      </div>
+      <div class="film-frame reveal">
+        <video id="promo-video" controls preload="none" playsinline poster="assets/video/amit-promo-poster.jpg" aria-describedby="film-desc">
+          <source src="assets/video/amit-promo.mp4" type="video/mp4">
+          <a href="assets/video/amit-promo.mp4">לצפייה בסרטון</a>
+        </video>
+        <button type="button" class="film-play" aria-label="הפעלת הסרטון: עמית לדרך, 2:24 דקות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+      </div>
+      <p id="film-desc" class="film-note reveal">סרטון של 2:24 דקות. בוגרים, מנטורים ומייסדת העמותה מספרים על הדרך. הסרטון כולל כתוביות בעברית.</p>
+    </div>
+  </section>
+
   <!-- MODEL: steps light up one by one along a route -->
   <section class="section model" id="model" aria-labelledby="model-title">
     <div class="wrap">
@@ -202,7 +210,6 @@
           <p>ליווי ממושך תוך כדי המעברים לשירות הצבאי, במהלכו ולאחריו - הכוונה ותמיכה להשלמת שירות משמעותי ויציאה מיטיבה לאזרחות.</p>
         </article>
       </div>
-      <p class="after reveal"><a class="btn btn-outline-white" href="about.html#programs">לכל התוכניות</a></p>
     </div>
   </section>
 
@@ -235,7 +242,7 @@
       <h2 id="youth-title" class="reveal">השתחררת?<br>יש לך <em>עמית</em> לדרך.</h2>
       <p class="lead reveal">ליווי אישי ממנטור/ית, סדנאות וכלים פרקטיים, נטוורקינג, מלגות ומענה אישי - ללא עלות.</p>
       <div class="actions reveal">
-        <a class="btn btn-navy" href="young/" target="_blank" rel="noopener">לאתר לחיילים משוחררים</a>
+        <a class="btn btn-navy" href="young/" target="_blank" rel="noopener">לאתר לחיילים משוחררים<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
       </div>
     </div>
     <ol class="youth-steps reveal-stagger" aria-label="איך זה עובד">
@@ -276,8 +283,8 @@
       </article>
       <article class="path path--org">
         <p class="eyebrow">חברות וארגונים</p>
-        <h3>מנהלים<br>סוללים דרך</h3>
-        <p>תוכנית מנטורינג בלעדית לארגון, שבה מנהלים ועובדים בכירים מלווים את צעירי עמית לדרך.</p>
+        <h3>הדרך שלכם<br>להיות שותפים</h3>
+        <p>אימוץ קבוצת עמית לדרך, התנדבות במנטורינג, שיתוף ידע מקצועי או תמיכה כספית - נבנה יחד את השותפות שמתאימה לכם.</p>
         <div class="actions"><a class="btn btn-orange" href="companies.html">לשיחת היכרות</a></div>
         <img class="shape" src="assets/brand/shapes/pointer-white.svg" alt="" aria-hidden="true">
       </article>
@@ -299,7 +306,7 @@
       <div class="news-grid reveal-stagger">
         <a class="news-card" href="blog.html">
           <div class="photo photo--duotone"><img src="assets/img/circle-indoor.jpg" alt="" loading="lazy"></div>
-          <div class="body"><span class="kind">ניוזלטר</span><h3>כותרת הניוזלטר הבא</h3><p>תקציר קצר של העדכון.</p></div>
+          <div class="body"><span class="kind">עדכון מהעמותה</span><h3>כותרת העדכון הבא</h3><p>תקציר קצר של העדכון.</p></div>
         </a>
         <a class="news-card" href="press.html">
           <div class="photo"><img src="assets/img/group-hike.jpg" alt="" loading="lazy"></div>
@@ -325,7 +332,7 @@
     <h2 id="yp-title">השתחררת לאחרונה?</h2>
     <p id="yp-desc">יש לך אתר משלך - ליווי אישי, סדנאות ומלגות. ללא עלות.</p>
     <div class="yp-actions">
-      <a class="btn btn-navy" href="young/" target="_blank" rel="noopener">לאתר שלך</a>
+      <a class="btn btn-navy" href="young/" target="_blank" rel="noopener">לאתר שלך<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
       <button type="button" class="yp-skip" data-yp-close>להמשך באתר העמותה</button>
     </div>
   </section>
@@ -339,14 +346,12 @@
       <div>
         <a class="logo" href="./"><img src="assets/brand/logos/logo-reversed.svg" alt="עמית לדרך - מנטורינג משנה חיים" width="452" height="174"></a>
         <p class="about">ליווי והעצמת חיילות וחיילים משוחררים בדרך לאזרחות, באמצעות מנטורים אישיים.</p>
-        <p class="partner">בשיתוף האגף לחיילים משוחררים ומילואים, משרד הביטחון</p>
       </div>
       <nav aria-labelledby="f-site">
         <h2 id="f-site">האתר</h2>
         <ul>
           <li><a href="about.html">אודות</a></li>
           <li><a href="model.html">המודל שלנו</a></li>
-          <li><a href="resources.html">מאגר מענים</a></li>
           <li><a href="blog.html">בלוג</a></li>
           <li><a href="press.html">מדברים עלינו</a></li>
         </ul>
@@ -357,7 +362,7 @@
           <li><a href="join.html#donate">תרומה</a></li>
           <li><a href="mentors.html">מנטורים ומנטוריות</a></li>
           <li><a href="companies.html">חברות וארגונים</a></li>
-          <li><a href="young/" target="_blank" rel="noopener">לחיילים משוחררים</a></li>
+          <li><a href="young/" target="_blank" rel="noopener">לחיילים משוחררים<span class="sr-only"> (נפתח בלשונית חדשה)</span></a></li>
         </ul>
       </nav>
       <nav aria-labelledby="f-social">
@@ -375,7 +380,7 @@
         <ul>
           <li><a href="tel:+972547924900"><bdi dir="ltr">054-792-4900</bdi></a></li>
           <li><a href="mailto:info@amitladerech.org"><bdi dir="ltr">info@amitladerech.org</bdi></a></li>
-          <li><span class="f-label">לחברות וארגונים:</span><a href="mailto:hadas@amitladerech.org"><bdi dir="ltr">hadas@amitladerech.org</bdi></a></li>
+          <li><span class="f-label">לחברות וארגונים:</span><a href="mailto:amit@amitladerech.org"><bdi dir="ltr">amit@amitladerech.org</bdi></a></li>
           <li><a class="f-form" href="contact.html">לטופס יצירת קשר</a></li>
         </ul>
       </div>

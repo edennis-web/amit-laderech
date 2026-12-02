@@ -18,7 +18,7 @@ section: about
 </main>
 ```
 
-`section` highlights the nav item: about | join | model | resources | news (blog, press) | contact (omit for legal pages).
+`section` highlights the nav item: about | join | model | news (blog, press) | contact (omit for legal pages).
 
 ## Rules
 
@@ -107,13 +107,6 @@ section: about
 | מנטורים ומנטוריות | mentors.html | /התנדבות |
 | חברות וארגונים | companies.html | /ארגוניםוחברות |
 | חיילות וחיילים משוחררים | young/ | /צעיריםות, /landing-page-v2 |
-| מאגר מענים | resources.html | /maagar-maanim |
-| תעסוקה והשכלה | employment-education.html | /employment-education |
-| תמיכה רגשית | emotional-support.html | /emotionalsupport |
-| מלגות | scholarships.html | /scholarships |
-| ייעוץ מקצועי | professional-advice.html | /professional-advice |
-| מיצוי זכויות | rights.html | /rights |
-| התנדבות (for young people) | volunteering.html | /volunteer |
 | בלוג (newsletters) | blog.html | new |
 | מדברים עלינו | press.html | /מדבריםעלינו |
 | דברו איתנו | contact.html | /דברואיתנו |
@@ -130,11 +123,15 @@ section: about
 | mentor sign-up form ("הצטרפו אלינו לדרך" for volunteers) | https://wkf.ms/3MEULDG |
 | young person sign-up form | https://wkf.ms/41ouIcn |
 | general "דברו איתנו" / join form | https://wkf.ms/3yWQKar |
-| contact form ("ליצירת קשר", every page) | https://forms.monday.com/forms/52748af7ecc5ed9221f1c259c17319fb?r=use1 |
+| contact form (contact page, per the client 1.12.26) | https://wkf.ms/3MEULDG |
 | internal volunteering sign-up (volunteer page) | https://forms.monday.com/forms/b11920a44c04b806e9dd15d7370772df?r=use1 |
 | volunteering questionnaire (volunteer page) | https://wkf.ms/3FifWHR |
-| companies contact | mailto:hadas@amitladerech.org |
+| companies contact | mailto:amit@amitladerech.org |
 | general email / phone | mailto:info@amitladerech.org / tel:+972547924900 |
-| youth program sign-up (Ministry of Defense, URL must not change) | https://www.amitladerech.org/landing-page-v2 |
+| youth program sign-up (youth site, direct form) | https://wkf.ms/41ouIcn |
+| Ministry of Defense landing page (NOT linked from the sites; URL must not change on the live domain) | https://www.amitladerech.org/landing-page-v2 |
 | Startline program | https://www.startline.org.il/ |
 | English site | https://www.amitladerech.org/english |
+
+
+English version: tools/pages-en/<slug>.html (same structure as the Hebrew page) -> site/en/. The EN / עב button links each page to its twin.
