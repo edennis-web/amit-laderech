@@ -17,7 +17,7 @@ ul { padding: 0; list-style: none; }
 :focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--cyan); }
 
-.sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sr-only { position: absolute !important; top: 0; left: 0; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip-link { position: absolute; inset-inline-start: var(--space-4); top: -100px; z-index: 100; background: var(--navy); color: var(--white); padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm); font-weight: 700; }
 .skip-link:focus { top: var(--space-4); }
 
@@ -50,3 +50,7 @@ ul { padding: 0; list-style: none; }
 .cookie-prefs label { display: flex; gap: var(--space-3); align-items: flex-start; font-size: 15px; line-height: 22px; }
 .cookie-prefs input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--navy); flex: none; }
 .cookie-prefs small { display: block; color: var(--ink-muted); }
+
+/* no lonely last words: headings are balanced, paragraphs avoid a one-word last line */
+h1, h2, h3 { text-wrap: balance; }
+p, li, blockquote, figcaption { text-wrap: pretty; }

@@ -411,10 +411,19 @@ html:has(.site-header) { scroll-padding-top: calc(96px + var(--strip)); }
 [dir="ltr"] .hero .route, [dir="ltr"] .programs .route, [dir="ltr"] .site-footer .route, [dir="ltr"] .impact-shape { transform: scaleX(-1); }
 [dir="ltr"] .programs .route { left: auto; right: -460px; }
 [dir="ltr"] .site-footer .route { left: auto; right: -420px; }
-[dir="ltr"] .impact-shape { left: auto; right: -70px; }
-@media (max-width: 900px) { [dir="ltr"] .hero .route { left: auto; right: -60%; } [dir="ltr"] .impact-shape { right: -50px; } }
+@media (max-width: 900px) { [dir="ltr"] .hero .route { left: auto; right: -60%; } }
 @media (min-width: 901px) { [dir="ltr"] .hero-route-wrap { left: 12px; right: calc(var(--edge) * -1); } }
 /* brand: English text is set in Montserrat */
 html[lang="en"] { --font-hebrew: "Montserrat", "Heebo", Arial, sans-serif; }
 @media (min-width: 901px) { html[lang="en"] .hero-copy h1 { font-size: clamp(32px, 3vw, 46px); } }
 html[lang="en"] .hero-copy h1 { letter-spacing: -0.01em; }
+html.js[dir="ltr"] .spin-in { transform: scaleX(-1) rotate(-40deg) scale(.6); }
+html.js[dir="ltr"] .spin-in.in { transform: scaleX(-1); }
+/* no decoration under text: the footer has no free corner, so its route is off; card corner shapes keep the text clear */
+.site-footer .route { display: none; }
+.path > .eyebrow, .path > h3 { padding-inline-end: 132px; }
+@media (max-width: 1000px) { .path > .eyebrow, .path > h3 { padding-inline-end: 96px; } }
+@media (max-width: 900px) { .hero .route, .programs .route { display: none; } }  /* phones: the text fills the width, no free corner */
+@media (max-width: 900px) { [dir="ltr"] .impact-shape { left: auto; right: -50px; } }
+@media (max-width: 420px) { html[lang="en"] .youth-strip span { display: none; } }
+@media (max-width: 1200px) { .path .shape { height: 130px; } .path > .eyebrow, .path > h3 { padding-inline-end: 96px; } }
