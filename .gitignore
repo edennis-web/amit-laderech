@@ -13,3 +13,6 @@ site/_mobile.html
 
 # Internal notes for the client - not public
 תוכן חסר*.md
+
+# organization documents published on the site
+!site/assets/docs/*.pdf
