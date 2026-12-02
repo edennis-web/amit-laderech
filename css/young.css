@@ -97,7 +97,6 @@ body[data-tone="light"] .ybar .logo-light { display: block; }
 .res h3 { font: 900 22px/1.15 var(--font-hebrew); }
 .res p { font-size: 15px; line-height: 22px; }
 .res .go { margin-top: auto; font-weight: 700; font-size: 15px; }
-.res a:hover .go { text-decoration: underline; }
 .swipe-x { font-size: 14px; color: #b9bcd6; }
 
 .elig { display: grid; gap: var(--space-3); }
@@ -199,12 +198,11 @@ body.young .cookie-bar { bottom: calc(var(--tabbar) + var(--space-3)); }
   .wall > .card:hover { transform: translateY(-4px); }
   .card > .content { padding: var(--space-12); gap: var(--space-4); }
 
-  /* order: hook | question + offer | two stories | how it works | resources | who + join */
-  .wall > .card:nth-child(1), .wall > .card:nth-child(5), .wall > .card:nth-child(7) { grid-column: 1 / -1; }
+  /* order: hook | question + offer | two stories | how it works | who + join */
+  .wall > .card:nth-child(1), .wall > .card:nth-child(5) { grid-column: 1 / -1; }
   .wall > .card:nth-child(5) { order: 1; }
   .wall > .card:nth-child(7) { order: 2; }
   .wall > .card:nth-child(8) { order: 3; }
-  .wall > .card:nth-child(9) { order: 4; }
 
   /* navy tiles get a hairline frame so every tile reads as a tile */
   .wall > .c-navy:not(.wide) { background: var(--white); color: var(--navy); }
@@ -286,3 +284,15 @@ body.young .cookie-bar { bottom: calc(var(--tabbar) + var(--space-3)); }
 /* direct sign-up on the first card (one tap to the form) */
 .hook-cta { justify-self: start; min-width: 220px; margin-top: var(--space-2); }
 @media (max-width: 1023px) { .hook-cta { width: 100%; max-width: 340px; } }
+
+/* buttons with a frame never also get an underline */
+.play, .to-main, .to-main-btn, .tb-join, .logo, .side-logo, .socials a, .side-links a { text-decoration: none; }
+.play svg { width: 16px; height: 16px; }   /* 48px tall, like every other button */
+
+/* story cards: "לצפייה בסיפור" always sits on the same line */
+.card:has(.play) > .content { display: flex; flex-direction: column; justify-content: flex-end; }
+.card:has(.play) .play { align-self: flex-start; }
+@media (min-width: 1024px) {
+  .wall > .card:has(.play) { justify-content: stretch; }
+  .card:has(.play) > .content { flex: 1; justify-content: flex-end; }
+}
