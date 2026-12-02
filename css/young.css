@@ -282,3 +282,7 @@ body.young .cookie-bar { bottom: calc(var(--tabbar) + var(--space-3)); }
 
 /* same height as .btn everywhere (16px, line-height 1, 48px min) */
 .to-main-btn, .play { line-height: 1; }
+
+/* direct sign-up on the first card (one tap to the form) */
+.hook-cta { justify-self: start; min-width: 220px; margin-top: var(--space-2); }
+@media (max-width: 1023px) { .hook-cta { width: 100%; max-width: 340px; } }
