@@ -61,7 +61,7 @@ def mark_current(header, slug, section):
 def head(meta, v, lang='he', slug='', home=False):
     he = lang == 'he'
     brand = 'עמית לדרך' if he else 'Amit LaDerech'
-    title = meta['title'] if meta['title'].endswith(brand) else f"{meta['title']} | {brand}"
+    title = meta['title'] if meta['title'].startswith(brand) or meta['title'].endswith(brand) else f"{meta['title']} | {brand}"
     up = '' if he else '../'                      # English pages live in site/en/
     page = '' if slug == 'index' else f'{slug}.html'
     alt_he, alt_en = (page or './', f'en/{page}') if he else (f'../{page}', page or './')
