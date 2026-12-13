@@ -351,7 +351,7 @@ svg.route[data-draw="load"].drawn path { --draw: 0; }
 /* youth entry in the hero: solid turquoise, above the two buttons, same width as them */
 .hero-young { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; justify-content: space-between; width: 100%; min-height: 56px; background: var(--cyan); color: var(--navy); text-decoration: none; font-size: 17px; line-height: 24px; padding: var(--space-3) var(--space-6); border-radius: var(--radius-sm); transition: transform .15s ease, box-shadow .15s ease; }
 .hero-young b { font-weight: 900; }
-.hero-young:hover { transform: translateY(-1px); box-shadow: 0 0 0 2px var(--white); }
+.hero-young:hover { transform: translateY(-1px); }
 .js .hero-copy .hero-young { animation: rise .9s 1.2s cubic-bezier(.2,.7,.2,1) both; }
 
 /* Join cards on desktop: shared rows, so headings, text and buttons line up across all three */
@@ -427,3 +427,32 @@ html.js[dir="ltr"] .spin-in.in { transform: scaleX(-1); }
 @media (max-width: 900px) { [dir="ltr"] .impact-shape { left: auto; right: -50px; } }
 @media (max-width: 420px) { html[lang="en"] .youth-strip span { display: none; } }
 @media (max-width: 1200px) { .path .shape { height: 130px; } .path > .eyebrow, .path > h3 { padding-inline-end: 96px; } }
+
+/* ---------- Youth band (home): the dedicated site for discharged soldiers ---------- */
+.youth-band { position: relative; overflow: hidden; background: var(--orange); color: var(--navy); padding-block: clamp(40px, 5vw, 64px); }
+.youth-band .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-6) var(--space-12); align-items: center; }
+.yb-copy { display: grid; gap: var(--space-2); max-width: 640px; }
+.yb-kicker { font: 700 14px/20px var(--font-hebrew); }
+.youth-band h2 { font: 900 clamp(26px, 3vw, 40px)/1.15 var(--font-hebrew); }
+.youth-band p:last-child { font-size: 18px; line-height: 28px; }
+.yb-actions { display: grid; gap: var(--space-3); min-width: 240px; }
+.yb-shape { position: absolute; width: clamp(90px, 8vw, 130px); bottom: -40px; inset-inline-end: 34%; opacity: .9; pointer-events: none; }
+@media (max-width: 900px) { .youth-band .wrap { grid-template-columns: 1fr; } .yb-actions { min-width: 0; grid-template-columns: 1fr 1fr; } .yb-shape { display: none; } }
+@media (max-width: 480px) { .yb-actions { grid-template-columns: 1fr; } }
+
+/* ---------- Footer: one grid line for everything ---------- */
+.site-footer .top { align-items: start; }
+.site-footer .logo { display: block; line-height: 0; }
+.site-footer .logo img { width: 168px; height: auto; display: block; }
+.site-footer .about { margin-top: var(--space-6); }
+.site-footer h2 { margin-bottom: var(--space-5, 20px); }
+.site-footer .top li, .site-footer .f-contact li { margin-bottom: var(--space-3); }
+.site-footer .top a { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 24px; line-height: 24px; }
+.site-footer a:hover { text-decoration: none; opacity: .7; }
+.site-footer .f-label { margin-bottom: 2px; }
+/* social: a short list, small icon + name, like the other columns */
+.social-list svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+/* bottom line: plain text links, no underline, same hover as the rest */
+.site-footer .bottom button { text-decoration: none; }
+.site-footer .bottom a, .site-footer .bottom button { color: #b9bcd6; }
+.site-footer .bottom nav { gap: var(--space-3) var(--space-6); }

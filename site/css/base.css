@@ -54,3 +54,11 @@ ul { padding: 0; list-style: none; }
 /* no lonely last words: headings are balanced, paragraphs avoid a one-word last line */
 h1, h2, h3 { text-wrap: balance; }
 p, li, blockquote, figcaption { text-wrap: pretty; }
+
+/* ---------- One hover language for every button (both sites) ----------
+   filled -> a little lighter; framed -> a soft tint inside the frame; text buttons -> lighter text */
+.btn, .play, .to-main, .to-main-btn, .hero-young, .yp-skip, .tb-join { transition: transform .15s ease, opacity .15s ease, background-color .15s ease, color .15s ease, box-shadow .15s ease; }
+.btn-navy:hover, .btn-orange:hover, .hero-young:hover, .to-main:hover { opacity: .85; }
+.btn-outline:hover { background-color: rgba(18, 23, 84, .08); }
+.btn-outline-white:hover { background-color: rgba(255, 255, 255, .14); }
+.yp-skip:hover, .site-footer .bottom button:hover, .c-cta .legal button:hover { opacity: .7; }
