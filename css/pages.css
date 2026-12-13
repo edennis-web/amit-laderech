@@ -206,3 +206,18 @@ html[lang="en"] .page-hero .lead { max-width: 54ch; }
 /* long labels in narrow cards wrap instead of being cut */
 .card-item .actions .btn { white-space: normal; line-height: 1.25; }
 @media (max-width: 360px) { .contact-grid .big.en { font-size: 17px; } }
+
+/* ---------- Text + quote: the text column and the quote are separated into a card ---------- */
+.split-quote { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
+.split-quote .prose, .prose-wide { max-width: 66ch; }
+.split-quote .prose > p:first-child, .prose-wide > p:first-child { font-size: 20px; line-height: 32px; font-weight: 500; }
+.split-quote aside { position: sticky; top: calc(80px + var(--strip, 0px) + 80px); }
+.split-quote .pull-quote { background: var(--navy); color: var(--white); padding: clamp(28px, 3vw, 44px); max-width: none; }
+.split-quote .pull-quote .mark { color: var(--orange); }
+.split-quote .pull-quote blockquote { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.6; font-weight: 400; }
+.split-quote .pull-quote figcaption { color: var(--cyan); }
+.is-navy .split-quote .pull-quote { background: var(--cyan); color: var(--navy); }
+.is-navy .split-quote .pull-quote figcaption { color: var(--navy); }
+@media (max-width: 900px) { .split-quote { grid-template-columns: 1fr; gap: var(--space-8); } .split-quote aside { position: static; } }
+/* inner pages: plain sections are white, so white / gray / navy sections read as separate parts */
+.inner .section:not(.is-paper):not(.is-navy) { background: var(--white); }
