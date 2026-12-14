@@ -11,11 +11,12 @@
 <meta property="og:description" content="שנה של ליווי אישי אחרי השחרור - ללא עלות.">
 <link rel="icon" href="../assets/brand/symbol/compass-mark.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/Heebo-Variable.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="../css/tokens.css?v=75cf33d4">
-<link rel="stylesheet" href="../css/base.css?v=75cf33d4">
-<link rel="stylesheet" href="../css/young.css?v=75cf33d4">
-<script src="../js/cookies.js?v=75cf33d4" defer></script>
-<script src="../js/young.js?v=75cf33d4" defer></script>
+<link rel="stylesheet" href="../css/tokens.css?v=f3f003bd">
+<link rel="stylesheet" href="../css/base.css?v=f3f003bd">
+<link rel="stylesheet" href="../css/young.css?v=f3f003bd">
+<script src="../js/cookies.js?v=f3f003bd" defer></script>
+<script src="../js/young.js?v=f3f003bd" defer></script>
+<script src="../js/stories.js?v=f3f003bd" defer></script>
 </head>
 <body class="young" data-tone="dark">
 <a class="skip-link" href="#c-join">דילוג להצטרפות</a>
@@ -23,7 +24,7 @@
 <!-- Phone top bar -->
 <header class="ybar">
   <a class="logo" href="./" aria-label="עמית לדרך"><img class="logo-dark" src="../assets/brand/logos/logo-white.svg" alt="עמית לדרך - מנטורינג משנה חיים" width="452" height="174"><img class="logo-light" src="../assets/brand/logos/logo-navy.svg" alt="" width="452" height="174"></a>
-  <span class="ybar-end"><a class="to-main" href="../">לאתר העמותה</a><span class="count" dir="ltr" aria-hidden="true"><span id="pos">1</span>/<span id="total">8</span></span></span>
+  <span class="ybar-end"><a class="to-main" href="../">לאתר העמותה</a><span class="count" dir="ltr" aria-hidden="true"><span id="pos">1</span>/<span id="total">9</span></span></span>
 </header>
 
 <!-- Navigation: bottom tab bar on phones, side menu on desktop (like TikTok web) -->
@@ -33,7 +34,7 @@
     <a href="#c-home" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>בית</span></a>
     <a href="#c-what"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg><span>מה מקבלים</span></a>
     <a href="https://wkf.ms/41ouIcn" class="tb-join" target="_blank" rel="noopener"><span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span><span class="lbl">להצטרפות</span><span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
-    <a href="#c-stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18"/><path d="M10 9v6l5-3z" fill="currentColor"/></svg><span>סיפורים</span></a>
+    <a href="#c-videos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18"/><path d="M10 9v6l5-3z" fill="currentColor"/></svg><span>סיפורים</span></a>
     <a href="#c-elig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>למי מתאים</span></a>
   </nav>
   <div class="side-foot">
@@ -93,6 +94,24 @@
     </div>
   </section>
 
+  <!-- 4. Video stories: tap a cover, it plays full screen -->
+  <section class="card c-reel" id="c-videos" data-tone="dark" aria-labelledby="hv">
+    <div class="content">
+      <p class="kicker">סיפורים מהדרך</p>
+      <h2 id="hv" class="mid">שומעים את זה<br>מהם.</h2>
+      <ul class="reel" aria-label="סרטונים של משתתפים ומנטורים">
+        <li><button type="button" class="reel-item" data-video="../assets/video/stories/y1.mp4" aria-label="צפייה בסרטון: רהף, משתתפת בתכנית"><img src="../assets/video/stories/y1.jpg" alt="" loading="lazy" width="720" height="1280"><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="reel-cap" aria-hidden="true"><b>רהף</b><span>משתתפת בתכנית</span></span></button></li>
+        <li><button type="button" class="reel-item" data-video="../assets/video/stories/y2.mp4" aria-label="צפייה בסרטון: עדי, משתתפת בתכנית"><img src="../assets/video/stories/y2.jpg" alt="" loading="lazy" width="720" height="1280"><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="reel-cap" aria-hidden="true"><b>עדי</b><span>משתתפת בתכנית</span></span></button></li>
+        <li><button type="button" class="reel-item" data-video="../assets/video/stories/y3.mp4" aria-label="צפייה בסרטון: אלמוג, 22, משדרות"><img src="../assets/video/stories/y3.jpg" alt="" loading="lazy" width="720" height="1280"><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="reel-cap" aria-hidden="true"><b>אלמוג, 22</b><span>משדרות</span></span></button></li>
+        <li><button type="button" class="reel-item" data-video="../assets/video/stories/y4.mp4" aria-label="צפייה בסרטון: און, 23, משתתף בתכנית"><img src="../assets/video/stories/y4.jpg" alt="" loading="lazy" width="720" height="1280"><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="reel-cap" aria-hidden="true"><b>און, 23</b><span>משתתף בתכנית</span></span></button></li>
+        <li><button type="button" class="reel-item" data-video="../assets/video/stories/y5.mp4" aria-label="צפייה בסרטון: עדיה, 26, מבאר שבע"><img src="../assets/video/stories/y5.jpg" alt="" loading="lazy" width="720" height="1280"><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="reel-cap" aria-hidden="true"><b>עדיה, 26</b><span>מבאר שבע</span></span></button></li>
+        <li><button type="button" class="reel-item" data-video="../assets/video/stories/y6.mp4" aria-label="צפייה בסרטון: בוגר התכנית, משתתף בתכנית"><img src="../assets/video/stories/y6.jpg" alt="" loading="lazy" width="720" height="1280"><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="reel-cap" aria-hidden="true"><b>בוגר התכנית</b><span>משתתף בתכנית</span></span></button></li>
+        <li><button type="button" class="reel-item" data-video="../assets/video/stories/y7.mp4" aria-label="צפייה בסרטון: מנטור וחניך, מדברים על הדרך"><img src="../assets/video/stories/y7.jpg" alt="" loading="lazy" width="720" height="1280"><span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="reel-cap" aria-hidden="true"><b>מנטור וחניך</b><span>מדברים על הדרך</span></span></button></li>
+      </ul>
+      <p class="swipe-x" aria-hidden="true">החליקו לצד</p>
+    </div>
+  </section>
+
   <!-- 4. Story - Gabriel -->
   <section class="card has-photo" id="c-stories" data-tone="dark" aria-labelledby="h4">
     <div class="visual photo photo--duotone"><img src="../assets/img/mentoring-session.jpg" alt="צעירה ומנטורית יושבות יחד ועובדות על תוכנית אישית" style="object-position:center 35%"></div>
@@ -101,7 +120,7 @@
       <h2 id="h4" class="sr-only">סיפור של בוגר: גבריאל</h2>
       <blockquote class="quote-txt">להתחיל תואר בהנדסת תעשייה וניהול ועבודה תוך כדי - מבחינתי זה לא היה קורה בלי התהליך העמוק שלי עם המנטור והתמיכה של העמותה.</blockquote>
       <p class="who">גבריאל מלמד, 27</p>
-      <a class="play" href="https://www.youtube.com/channel/UCtUg4pi7WJib9irJWqnuzmw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>לצפייה בסיפור<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
+      <a class="play" href="#c-videos"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>לסרטונים</a>
     </div>
   </section>
 
@@ -127,7 +146,7 @@
       <h2 id="h6" class="sr-only">סיפור של בוגרת: שלומית</h2>
       <blockquote class="quote-txt">התכנית של ״עמית לדרך״ נתנה לי גב ותמיכה ועזרה לי להתגבר על הפער ביני לבין האחרים, וביני לבין המכללה. אני כל כך ממליצה לכל מי שמגיע מרקע שלא מאפשר, להצטרף לתכנית!</blockquote>
       <p class="who">שלומית סיט, 25</p>
-      <a class="play" href="https://www.youtube.com/channel/UCtUg4pi7WJib9irJWqnuzmw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>לצפייה בסיפור<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
+      <a class="play" href="#c-videos"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>לסרטונים</a>
     </div>
   </section>
 

@@ -89,6 +89,7 @@ def head(meta, v, lang='he', slug='', home=False):
 <script src="{up}js/cookies.js?v={v}" defer></script>
 <script src="{up}js/route-draw.js?v={v}" defer></script>
 <script src="{up}js/main.js?v={v}" defer></script>
+<script src="{up}js/stories.js?v={v}" defer></script>
 </head>
 <body{body}>
 '''
