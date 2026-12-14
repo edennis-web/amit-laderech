@@ -166,27 +166,32 @@ body.young .cookie-bar { bottom: calc(var(--tabbar) + var(--space-3)); }
   body.young { background: var(--paper); color: var(--navy); }
   .side { position: fixed; top: 0; left: 0; right: 0; height: 80px; z-index: 30; background: var(--white); box-shadow: 0 1px 0 var(--hairline);
     display: flex; align-items: center; gap: var(--space-2); padding-inline: max(var(--space-12), calc((100vw - 1120px) / 2)); }
-  .side-logo { display: block; margin-inline-end: var(--space-8); }
-  .side-logo img { width: 140px; }
+  /* same header as the main site: logo | (space) | links | buttons */
+  .side { gap: var(--space-1); }
+  .side-logo { display: block; margin-inline-end: auto; }
+  .side-logo img { width: 148px; height: auto; }
   .tabbar, .side-foot { display: contents; }
-  .tabbar a { position: relative; display: flex; align-items: center; gap: var(--space-2); font: 500 16px/1 var(--font-hebrew); padding: var(--space-3); min-height: 48px; color: var(--navy); }
-  .tabbar a svg { width: 20px; height: 20px; color: var(--navy); }
-  .tabbar a:hover:not(.tb-join) { box-shadow: inset 0 -3px 0 var(--hairline); }
-  .tabbar a[aria-current="true"]:not(.tb-join) { color: var(--navy); font-weight: 700; }
-  .tabbar a[aria-current="true"]:not(.tb-join)::before { top: auto; bottom: 0; right: var(--space-3); left: var(--space-3); width: auto; height: 3px; }
-  .tabbar a[aria-current="true"] svg { color: var(--orange); }
+  .tabbar a { position: relative; display: flex; align-items: center; font: 500 16px/1 var(--font-hebrew); padding: var(--space-3); min-height: 44px; color: var(--navy); transition: color .2s; }
+  .tabbar a:not(.tb-join) svg { display: none; }
+  .tabbar a:hover, .tabbar a:focus-visible { color: var(--navy); }
+  /* hover / current: the main site's thin orange underline that opens from the center */
+  .tabbar a:not(.tb-join)::before { content: ""; position: absolute; inset-inline: var(--space-3); top: auto; bottom: 4px; width: auto; height: 2px; background: var(--orange); transform: scaleX(0); transition: transform .28s cubic-bezier(.2,.7,.2,1); }
+  .tabbar a:not(.tb-join):hover::before, .tabbar a:not(.tb-join):focus-visible::before, .tabbar a[aria-current="true"]:not(.tb-join)::before { transform: scaleX(1); }
+  .tabbar a[aria-current="true"]:not(.tb-join) { color: var(--navy); font-weight: 500; }
+  .tabbar a[aria-current="true"]:not(.tb-join)::before { top: auto; bottom: 4px; width: auto; height: 2px; }
   .side .side-note, .side .side-links { display: none; }
   .tabbar a, .to-main-btn { white-space: nowrap; }
   .card { color: var(--white); }
   .c-orange, .c-cyan, .c-coral { color: var(--navy); }
-  .side-foot .to-main-btn { order: 2; margin-inline-start: auto; color: var(--navy); box-shadow: inset 0 0 0 2px var(--navy); }
-  .side-foot .to-main-btn:hover { background: rgba(18, 23, 84, .08); }
+  .side-foot .to-main-btn { order: 2; margin-inline-start: var(--space-6); color: var(--navy); box-shadow: inset 0 0 0 2px var(--navy); }
+  .side-foot .to-main-btn:hover { background: rgba(18, 23, 84, .08); transform: translateY(-1px); }
+  .side-foot .to-main-btn { transition: transform .15s ease, background-color .15s ease; }
   /* join: same size and look as the main site's orange button */
   .tb-join { order: 3; margin-inline-start: var(--space-3); flex-direction: row-reverse; background: var(--orange); border-radius: var(--radius-sm); padding: var(--space-4) var(--space-6) !important; min-height: 48px; transition: transform .15s; }
   .tb-join .plus { width: auto; height: auto; background: none; }
   .tb-join .plus svg { width: 18px; height: 18px; }
   .tb-join .lbl { color: var(--navy) !important; font: 700 16px/1 var(--font-hebrew); }
-  .tb-join:hover { transform: translateY(-1px); }
+  .tb-join:hover { transform: translateY(-1px); opacity: .85; }
   .tb-join:hover .plus { box-shadow: none; }
   .tb-join[aria-current="true"] { background: var(--orange); box-shadow: none; }
   .tb-join[aria-current="true"] .lbl { color: var(--navy) !important; }
