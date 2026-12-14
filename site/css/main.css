@@ -41,6 +41,8 @@
 .site-header .wrap { display: flex; align-items: center; gap: var(--space-6); min-height: 80px; }
 .site-header .logo img { width: 148px; height: auto; }
 .nav { margin-inline-start: auto; }
+/* desktop: links sit right next to the logo, buttons at the far end */
+@media (min-width: 1181px) { .nav { margin-inline-start: 0; } .header-cta { margin-inline-start: auto; } }
 .nav-list { display: flex; gap: var(--space-1); align-items: center; }
 .nav-list > li { position: relative; }
 .nav-top { position: relative; display: flex; align-items: center; gap: 6px; font: 500 16px/1 var(--font-hebrew); color: var(--navy); background: none; border: 0; cursor: pointer; text-decoration: none; padding: var(--space-3); min-height: 44px; transition: color .2s; }
