@@ -57,7 +57,7 @@
 .is-navy .prose a:not(.btn) { color: var(--cyan); }
 .prose strong { font-weight: 700; }
 
-.split { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-12); align-items: start; }
+.split { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-12); align-items: center; }
 .split > .photo { min-height: 360px; }
 @media (max-width: 900px) { .split { grid-template-columns: 1fr; gap: var(--space-8); } }
 
@@ -208,16 +208,16 @@ html[lang="en"] .page-hero .lead { max-width: 54ch; }
 @media (max-width: 360px) { .contact-grid .big.en { font-size: 17px; } }
 
 /* ---------- Text + quote: the text column and the quote are separated into a card ---------- */
-.split-quote { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
-.split-quote .prose, .prose-wide { max-width: 66ch; }
+.split-quote { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+.split-quote .prose { max-width: none; }
+.prose-wide { max-width: 66ch; }
 .split-quote .prose > p:first-child, .prose-wide > p:first-child { font-size: 20px; line-height: 32px; font-weight: 500; }
-.split-quote aside { position: sticky; top: calc(80px + var(--strip, 0px) + 80px); }
 .split-quote .pull-quote { background: var(--navy); color: var(--white); padding: clamp(28px, 3vw, 44px); max-width: none; }
 .split-quote .pull-quote .mark { color: var(--orange); }
 .split-quote .pull-quote blockquote { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.6; font-weight: 400; }
 .split-quote .pull-quote figcaption { color: var(--cyan); }
 .is-navy .split-quote .pull-quote { background: var(--cyan); color: var(--navy); }
 .is-navy .split-quote .pull-quote figcaption { color: var(--navy); }
-@media (max-width: 900px) { .split-quote { grid-template-columns: 1fr; gap: var(--space-8); } .split-quote aside { position: static; } }
+@media (max-width: 900px) { .split-quote { grid-template-columns: 1fr; gap: var(--space-8); } }
 /* inner pages: plain sections are white, so white / gray / navy sections read as separate parts */
 .inner .section:not(.is-paper):not(.is-navy) { background: var(--white); }
