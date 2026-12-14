@@ -29,6 +29,7 @@ body[data-tone="light"] .ybar .logo-light { display: block; }
 
 /* Photo cards on phones: photo panel on top, navy panel below — flush */
 .card.has-photo { background: var(--navy); justify-content: flex-start; }
+.card.has-photo.c-coral { background: var(--coral); }
 .card.has-photo > .visual { position: relative; flex: 0 0 42%; }
 .card.has-photo > .content { flex: 1; align-content: start; padding-top: var(--space-6); }
 
@@ -209,7 +210,7 @@ body.young .cookie-bar { bottom: calc(var(--tabbar) + var(--space-3)); }
   .wall > .c-navy:not(.wide) { background: var(--white); color: var(--navy); }
   .wall > .c-navy:not(.wide) .kicker { color: var(--ink-muted); }
   .wall > .c-navy:not(.wide) .steps li { background: var(--white); box-shadow: inset 0 0 0 1px var(--hairline); }
-  .wall > .c-orange, .wall > .c-cyan, .wall > .c-coral { justify-content: center; }
+  .wall > .c-orange, .wall > .c-cyan, .wall > .c-coral:not(.has-photo) { justify-content: center; }
 
   /* hook: photo and headline side by side */
   .wall > .card.has-photo:nth-child(1) { display: grid; grid-template-columns: 1fr 1fr; min-height: min(620px, calc(100vh - 96px)); }
