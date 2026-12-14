@@ -62,3 +62,30 @@ p, li, blockquote, figcaption { text-wrap: pretty; }
 .btn-outline:hover { background-color: rgba(18, 23, 84, .08); }
 .btn-outline-white:hover { background-color: rgba(255, 255, 255, .14); }
 .yp-skip:hover, .site-footer .bottom button:hover, .c-cta .legal button:hover { opacity: .7; }
+
+/* ---------- Video stories (youth site + mentors page) ---------- */
+.reel { display: flex; gap: var(--space-3); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: var(--space-2); list-style: none; margin: 0; }
+.reel::-webkit-scrollbar { display: none; }
+.reel li { flex: 0 0 clamp(140px, 40vw, 200px); scroll-snap-align: start; }
+.reel-item { position: relative; display: block; width: 100%; aspect-ratio: 9 / 16; padding: 0; border: 0; background: var(--navy); cursor: pointer; overflow: hidden; border-radius: var(--radius-sm); color: var(--white); text-align: start; transition: transform .2s ease, opacity .2s ease; }
+.reel-item img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.reel-item::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(to top, rgba(18, 23, 84, .92), rgba(18, 23, 84, 0)); }
+.reel-play { position: absolute; top: var(--space-3); inset-inline-start: var(--space-3); z-index: 1; width: 40px; height: 40px; border-radius: 50%; background: var(--orange); color: var(--white); display: grid; place-items: center; }
+.reel-play svg { width: 18px; height: 18px; margin-inline-start: 3px; }
+.reel-cap { position: absolute; inset-inline: var(--space-3); bottom: var(--space-3); z-index: 1; display: grid; gap: 2px; font-size: 13px; line-height: 18px; }
+.reel-cap b { font-size: 16px; line-height: 22px; font-weight: 700; }
+.reel-item:hover { transform: translateY(-3px); }
+.reel-item:hover .reel-play { opacity: .85; }
+.reel-item:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+@media (min-width: 900px) { .reel-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 220px)); gap: var(--space-6); overflow: visible; } .reel-3 li { flex: none; } }
+.reel-note { color: var(--ink-muted); font-size: 15px; }
+/* full screen player */
+.vplayer { padding: 0; border: 0; background: transparent; max-width: none; max-height: none; width: 100vw; height: 100dvh; display: none; }
+.vplayer[open] { display: grid; place-items: center; }
+.vplayer::backdrop { background: rgba(18, 23, 84, .92); }
+.vplayer video { max-width: min(100vw, calc(100dvh * 9 / 16)); max-height: 100dvh; width: auto; height: 100dvh; background: #000; }
+.vp-close { position: fixed; top: max(12px, env(safe-area-inset-top)); inset-inline-end: 12px; z-index: 2; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--white); color: var(--navy); display: grid; place-items: center; cursor: pointer; }
+.vp-close svg { width: 22px; height: 22px; }
+.vp-close:hover { opacity: .85; }
+.vp-close:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+html.vp-open { overflow: hidden; }
